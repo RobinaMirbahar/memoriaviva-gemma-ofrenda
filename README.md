@@ -175,3 +175,7 @@ AI Researcher · Cloud Solutions Architect · Co-Author of [*AI Engineering*](ht
 [![Medium](https://img.shields.io/badge/Medium-@robinamirbahar-12100E?style=flat-square&logo=medium)](https://medium.com/@robinamirbahar)
 [![YouTube](https://img.shields.io/badge/YouTube-@robinacodesai-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@robinacodesai)
 [![Amazon Book](https://img.shields.io/badge/Amazon%20Book-AI%20Engineering-FF9900?style=flat-square&logo=amazon)](https://amazon.com/dp/B0GWCZWCF4)
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/memoriaviva-gemma-ofrenda/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
